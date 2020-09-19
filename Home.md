@@ -7,8 +7,8 @@ https://www.ceramicartspace.com/
 https://www.estatenyheter.no/
 -Plugin developed in WordPress as role of PHP Developer.
 
-https://www.palmer.no/ as a role of PHP Developer.
--Site in WordPress.
+https://www.palmer.no/ 
+-Site in WordPress as a role of PHP Developer.
 
 https://portal.healthathome.com.np/auth/login
 -Portal developed in PHP Laravel 5.8 for providing health service to
