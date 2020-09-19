@@ -1,7 +1,11 @@
 **List of Recent Projects:**
 
+http://mgnfy.net/admin/
+http://mgnfy.net/api/documentation
+-API and Admin module developed using PHP framework, Laravel 5.5 as role of Web Developer.
+
 https://www.ceramicartspace.com/
--Web application developed in Open cart as a role of web Developer.
+-Web application developed in Open cart as a role of Web Developer.
 
 
 https://www.estatenyheter.no/
